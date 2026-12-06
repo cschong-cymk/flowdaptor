@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>What We Built at Anthropic's San Francisco Coding Event — FlowDaptor Blog</title>
+<meta name="description" content="FlowDaptor joined Anthropic's coding event in San Francisco to test our agentic roadmap against real enterprise workflows. Here's what we're improving." />
+<link rel="stylesheet" href="../../assets/site.css?v=20260616-1713" />
+<style>
+:root{--fd-paper:#05060F}
+body{background:#05060F!important;color:#F5EDE6!important}
+.fd-nav{display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:space-between!important}
+.fd-nav-links{flex-direction:row!important;list-style:none!important}
+.fd-nav-links a{color:rgba(236,241,248,0.75)!important;-webkit-text-fill-color:rgba(236,241,248,0.75)!important}
+.fd-nav-cta{color:#03121a!important;-webkit-text-fill-color:#03121a!important;background:linear-gradient(90deg,#2BCFFF,#38E8C4)!important}
+.fd-logo img{height:26px!important}
+h1,h2,h3{color:#F5EDE6!important;-webkit-text-fill-color:#F5EDE6!important;background:none!important}
+h1 em,h2 em{font-style:normal!important;background:linear-gradient(90deg,#2BCFFF,#38E8C4)!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important;-webkit-text-fill-color:transparent!important}
+p{color:rgba(236,241,248,0.75)!important;-webkit-text-fill-color:rgba(236,241,248,0.75)!important}
+.bl-wrap{max-width:720px;margin:0 auto;padding:5rem 2.5rem 6rem}
+.bl-meta{display:flex;gap:1rem;margin-bottom:2rem;flex-wrap:wrap;align-items:center}
+.bl-tag{font-size:11px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:#2BCFFF;-webkit-text-fill-color:#2BCFFF;border:1px solid rgba(43,207,255,0.3);padding:5px 12px;border-radius:999px;background:rgba(43,207,255,0.06)}
+.bl-date{font-size:13px;color:var(--text-muted);-webkit-text-fill-color:var(--text-muted)}
+.bl-cover{margin:2.5rem 0;border-radius:12px;overflow:hidden;border:1px solid rgba(200,220,255,0.08)}
+.bl-cover img{width:100%;display:block}
+.bl-cover figcaption{font-size:12px;color:var(--text-muted);-webkit-text-fill-color:var(--text-muted);padding:0.75rem 1rem;text-align:center}
+.bl-wrap h1{font-size:clamp(2rem,4vw,3rem);font-weight:700;line-height:1.15;letter-spacing:-0.02em;margin-bottom:1.5rem}
+.bl-wrap h2{font-size:clamp(1.3rem,2.6vw,1.7rem);font-weight:700;line-height:1.25;letter-spacing:-0.01em;margin:3rem 0 1.25rem}
+.bl-wrap p{font-size:1rem;line-height:1.85;margin-bottom:1.5rem}
+.bl-wrap p strong{color:#F5EDE6;-webkit-text-fill-color:#F5EDE6;font-weight:700}
+.bl-wrap p a{color:#2BCFFF;-webkit-text-fill-color:#2BCFFF}
+.bl-lede{font-size:1.2rem!important;line-height:1.7!important;color:rgba(236,241,248,0.9)!important;-webkit-text-fill-color:rgba(236,241,248,0.9)!important}
+.bl-strike{margin:2rem 0;padding:1rem 1.5rem;border-left:3px solid #2BCFFF;background:rgba(43,207,255,0.06);border-radius:0 8px 8px 0;font-weight:700;font-size:1.05rem;color:#F5EDE6!important;-webkit-text-fill-color:#F5EDE6!important;line-height:1.5}
+.bl-quote{margin:2rem 0;padding-left:1.5rem;border-left:3px solid rgba(200,220,255,0.18);font-style:italic;font-size:1.1rem;line-height:1.7;color:rgba(236,241,248,0.85)!important;-webkit-text-fill-color:rgba(236,241,248,0.85)!important}
+.bl-cta{background:#0C0F1C;border:1px solid rgba(200,220,255,0.08);border-radius:12px;padding:2.5rem;text-align:center;margin-top:4rem}
+.bl-cta h3{font-size:1.4rem;font-weight:700;margin-bottom:0.75rem}
+.bl-cta p{margin-bottom:1.5rem}
+.bl-cta-btns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+.bl-cta-btn{display:inline-block;background:linear-gradient(90deg,#2BCFFF,#38E8C4);color:#03121a!important;-webkit-text-fill-color:#03121a!important;font-size:14px;font-weight:700;padding:0.75rem 2rem;border-radius:999px;text-decoration:none}
+.bl-cta-link{display:inline-block;font-size:14px;font-weight:600;color:rgba(236,241,248,0.5)!important;-webkit-text-fill-color:rgba(236,241,248,0.5)!important;border-bottom:1px solid rgba(200,220,255,0.2);padding-bottom:2px;text-decoration:none;align-self:center}
+.fd-footer{background:#080A16!important;border-top:0.5px solid rgba(200,220,255,0.07)!important;padding:2.5rem!important;display:flex!important;flex-direction:column!important;align-items:center!important;gap:1.25rem!important;text-align:center!important}
+.fd-footer-logo img{height:26px;opacity:0.5}
+.fd-footer-links{display:flex!important;flex-wrap:wrap!important;gap:1.5rem!important;justify-content:center!important;list-style:none!important}
+.fd-footer-links a{font-size:12px!important;font-weight:600!important;letter-spacing:0.06em!important;text-transform:uppercase!important;color:var(--text-muted)!important;-webkit-text-fill-color:var(--text-muted)!important}
+.fd-footer-copy{font-size:12px;color:var(--text-dim);-webkit-text-fill-color:var(--text-dim)}
+</style>
+</head>
+<body>
+<nav class="fd-nav">
+  <a href="../../" class="fd-logo"><img src="../../assets/flowdaptor-logo-small.png" alt="FlowDaptor" /></a>
+  <ul class="fd-nav-links">
+    <li><a href="../../products/">Products</a></li>
+    <li><a href="../../workflow/">Workflows</a></li>
+    <li><a href="../../enterprise/">Enterprise</a></li>
+    <li><a href="../../training/">Training</a></li>
+    <li><a href="../../blog/" class="active">Blog</a></li>
+    <li><a href="../../about/">About</a></li>
+    <li><a href="../../store/" class="store-link">Store</a></li>
+  </ul>
+  <a class="fd-nav-cta" href="../../contact/">Get in touch</a>
+</nav>
+
+<div class="bl-wrap">
+  <div class="bl-meta">
+    <span class="bl-tag">Events</span>
+    <span class="bl-date">December 2026</span>
+  </div>
+
+  <h1>What We Built at <em>Anthropic's</em> San Francisco Coding Event</h1>
+
+  <p class="bl-lede">We joined Anthropic's coding event in San Francisco to stress-test FlowDaptor's roadmap against the real workflows enterprise teams are trying to automate.</p>
+
+  <figure class="bl-cover">
+    <img src="../../assets/claude-sf-event-room.jpg" alt="FlowDaptor team at the Anthropic coding event in San Francisco" />
+    <figcaption>The room: builders, laptops, and the kind of focus you cannot fake.</figcaption>
+  </figure>
+
+  <p>Most AI events feel like product theatres. This one felt like a garage. No keynote, no carefully rehearsed demo — just engineers sitting shoulder-to-shoulder, wiring agents into actual systems. For us, that is the only environment that matters.</p>
+
+  <p>We came with a specific brief: validate the feature improvements we are making before FlowDaptor moves deeper into enterprise agentic AI integration. Every conversation in that room either confirmed a bet or exposed a blind spot.</p>
+
+  <p class="bl-strike">The pattern was clear: enterprise buyers are past the demo phase. They want agents that run, audit, and recover.</p>
+
+  <h2>Feature improvements we pressure-tested</h2>
+
+  <p><strong>1. Context plumbing, not prompt magic.</strong> The teams moving fastest were not the ones with the cleverest prompts. They were the ones with the cleanest context pipelines — structured memory, source attribution, and tight feedback loops. We are hardening FlowDaptor's context layer so enterprise agents know what they know, and more importantly, what they do not.</p>
+
+  <p><strong>2. Governance before scale.</strong> Every useful agent in the room had a human checkpoint, an audit trail, or a kill switch. We are building those guardrails directly into our n8n agent templates: approval nodes, execution logs, and role-based permissions that fit existing IT policies.</p>
+
+  <p><strong>3. Modular agent teams.</strong> Enterprise work is not one chatbot doing everything. It is a dispatcher, a researcher, a validator, and a writer coordinating without stepping on each other. We are refining FlowDaptor's agent-team patterns so each agent has a bounded job, clear handoffs, and observable state.</p>
+
+  <p><strong>4. Integration that respects existing stacks.</strong> The best workflows we saw plugged into tools the company already used — CRMs, ERPs, support systems — instead of asking for yet another dashboard. Our integration work is focused on making agents first-class citizens inside those systems.</p>
+
+  <figure class="bl-cover">
+    <img src="../../assets/claude-hello-sf.jpg" alt="Hello, San Francisco welcome screen" />
+    <figcaption>The opening screen kept it simple. We like that restraint.</figcaption>
+  </figure>
+
+  <h2>What enterprise agentic AI really asks for</h2>
+
+  <p>Enterprise agentic AI is not about giving a model more freedom. It is about giving operators more leverage — without losing control. The questions we heard most were not "Can it write faster?" They were "Can we trace its decisions?", "Can we roll it back?", and "Will it break our compliance posture?"</p>
+
+  <p>Those questions shape our roadmap more than any benchmark. Speed is table stakes. Trust is the differentiator.</p>
+
+  <p class="bl-quote">The next year belongs to the teams that stop presenting agents and start operating them.</p>
+
+  <p>FlowDaptor is a Singapore-based AI automation studio, but the builder discipline we saw in San Francisco is the same one we bring into every enterprise engagement: ship fast, audit everything, and design for production on day one.</p>
+
+  <p><em>Disclosure: this is our own event recap, not an official Anthropic statement. Photos shared with the permission of attendees; we have not named individuals.</em></p>
+
+  <div class="bl-cta">
+    <h3>Exploring agentic AI for your enterprise?</h3>
+    <p>We design, audit, and deploy n8n agents that integrate with the systems you already use.</p>
+    <div class="bl-cta-btns">
+      <a class="bl-cta-btn" href="../../enterprise/">Enterprise AI</a>
+      <a class="bl-cta-link" href="../../contact/">Talk to us</a>
+    </div>
+  </div>
+</div>
+
+<footer class="fd-footer">
+  <div class="fd-footer-logo"><img src="../../assets/flowdaptor-logo-small.png" alt="FlowDaptor"/></div>
+  <ul class="fd-footer-links">
+    <li><a href="../../products/">Products</a></li><li><a href="../../store/">Store</a></li><li><a href="../../blog/">Blog</a></li><li><a href="../../contact/">Contact</a></li>
+  </ul>
+  <div class="fd-footer-copy">FlowDaptor Pte. Ltd. &copy; 2026</div>
+</footer>
+<script src="../../assets/nav.js" defer></script>
+</body>
+</html>
