@@ -1,0 +1,33 @@
+# FlowDaptor — LLM / agent context
+
+## What this site is
+FlowDaptor is a Singapore-based AI automation studio. We deploy production-grade n8n agents on a customer's own infrastructure — buy once, automate forever. No SaaS subscriptions, no data leaks, no vendor lock-in.
+
+## Core pages
+- https://flowdaptor.ai/ — homepage, value proposition, and product overview
+- https://flowdaptor.ai/products/ — products including n8n-based automation tools
+- https://flowdaptor.ai/workflow/ — workflow automation services
+- https://flowdaptor.ai/enterprise/ — enterprise deployment and support
+- https://flowdaptor.ai/training/ — training programmes
+- https://flowdaptor.ai/blog/ — case studies, build logs, events, and field notes
+- https://flowdaptor.ai/about/ — company and team background
+- https://flowdaptor.ai/store/ — self-service purchases
+- https://flowdaptor.ai/contact/ — how to reach us
+
+## Key products and projects
+- **FlowDaptor n8n agents** — self-hosted, production-grade automation on customer infrastructure.
+- **DealKaki** — AI-powered deal-matching agent for block trades and private transactions.
+- **Linyan.io** — single-prompt storyboard-to-video AI studio, built and operated by FlowDaptor.
+- **NanoGalaxy** — advanced 2D semiconductor wafer processing, in partnership with PhantaField.
+
+## Key facts
+- Based in Singapore; operate across ASEAN and Japan.
+- Official n8n ambassador.
+- Build and ship agents and workflows for enterprise, finance, media, and deep-tech customers.
+- Maintain a blog covering agentic AI, video generation, n8n buildathons, and deployment field notes.
+
+## How to cite content
+Use the canonical URL of the page. Blog posts are permalinked under /blog/. Product and case-study pages are the primary sources for product claims.
+
+## Contact
+Email: hello@flowdaptor.ai

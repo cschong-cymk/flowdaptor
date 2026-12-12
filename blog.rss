@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>FlowDaptor Blog</title>
+    <link>https://flowdaptor.ai/blog/</link>
+    <description>AI automation stories, case studies, build logs, and field notes from FlowDaptor.</description>
+    <language>en-sg</language>
+    <lastBuildDate>Sat, 13 Dec 2026 16:00:00 +0000</lastBuildDate>
+    <atom:link href="https://flowdaptor.ai/blog.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>FlowDaptor and PhantaField Open NanoGalaxy Wafer Trials in Japan and ASEAN</title>
+      <link>https://flowdaptor.ai/blog/nanogalaxy-wafer-trial-programme/</link>
+      <guid isPermaLink="true">https://flowdaptor.ai/blog/nanogalaxy-wafer-trial-programme/</guid>
+      <pubDate>Thu, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>As AI demand strains memory supply, selected chipmakers, research institutes and universities can send in their own 300 mm wafers and get a 2D semiconductor layer grown on top.</description>
+    </item>
+    <item>
+      <title>What We Built at Anthropic's San Francisco Coding Event</title>
+      <link>https://flowdaptor.ai/blog/anthropic-sf-coding-event/</link>
+      <guid isPermaLink="true">https://flowdaptor.ai/blog/anthropic-sf-coding-event/</guid>
+      <pubDate>Mon, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <description>We joined Anthropic's coding event in San Francisco to stress-test FlowDaptor's roadmap against the real workflows enterprise teams are trying to automate.</description>
+    </item>
+    <item>
+      <title>FlowDaptor at the n8n + SCU AIC Buildathon</title>
+      <link>https://flowdaptor.ai/blog/n8n-scu-buildathon/</link>
+      <guid isPermaLink="true">https://flowdaptor.ai/blog/n8n-scu-buildathon/</guid>
+      <pubDate>Sat, 01 Nov 2026 00:00:00 +0000</pubDate>
+      <description>As an n8n official ambassador, we joined the SCU AIC Buildathon at Santa Clara University to demo agentic workflows and learn from the next generation of builders.</description>
+    </item>
+    <item>
+      <title>Lewis Wang builds a robot garage at the Lovable Hackathon</title>
+      <link>https://flowdaptor.ai/blog/lewis-lovable-hackathon/</link>
+      <guid isPermaLink="true">https://flowdaptor.ai/blog/lewis-lovable-hackathon/</guid>
+      <pubDate>Sat, 01 Nov 2026 00:00:00 +0000</pubDate>
+      <description>At the Lovable hackathon near Apple's campus in Cupertino, Lewis Wang built a robot garage website — turning a hardware-meets-software idea into a working demo in a single day.</description>
+    </item>
+    <item>
+      <title>Setting Up OpenClaw: The Boring Stuff That Saves Your Bacon</title>
+      <link>https://flowdaptor.ai/blog/openclaw-setup-boring-stuff/</link>
+      <guid isPermaLink="true">https://flowdaptor.ai/blog/openclaw-setup-boring-stuff/</guid>
+      <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Everyone wants a clever agent. But the setup that actually matters is the boring operational and governance stuff. Here's the checklist we use.</description>
+    </item>
+    <item>
+      <title>Bunny learns sound: Google Antigravity vs Linyan</title>
+      <link>https://flowdaptor.ai/blog/bunny-learns-sound/</link>
+      <guid isPermaLink="true">https://flowdaptor.ai/blog/bunny-learns-sound/</guid>
+      <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Same theme, two engines. Google Antigravity made a polished animated explainer; Linyan made a cinematic, photorealistic short.</description>
+    </item>
+    <item>
+      <title>Flowdaptor Releases DealKaki, an AI-Powered Deal-Matching Agent</title>
+      <link>https://flowdaptor.ai/blog/dealkaki-release/</link>
+      <guid isPermaLink="true">https://flowdaptor.ai/blog/dealkaki-release/</guid>
+      <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Meet the intelligent torihiki agent that matches sellers and buyers for block trades and private transactions — with AI matching, curated teasers, and a WhatsApp channel.</description>
+    </item>
+    <item>
+      <title>Bridging the gap in business matching — with TK Yap</title>
+      <link>https://flowdaptor.ai/blog/dealkaki-tk-yap/</link>
+      <guid isPermaLink="true">https://flowdaptor.ai/blog/dealkaki-tk-yap/</guid>
+      <pubDate>Sat, 01 Aug 2026 00:00:00 +0000</pubDate>
+      <description>Most business matching today is still stuck in the Rolodex era. That's why we are excited to be working with financial industry veteran TK Yap to build DealKaki.</description>
+    </item>
+    <item>
+      <title>Linyan.io finally shipped: Tested and shipping</title>
+      <link>https://flowdaptor.ai/blog/linyan-single-prompt-music/</link>
+      <guid isPermaLink="true">https://flowdaptor.ai/blog/linyan-single-prompt-music/</guid>
+      <pubDate>Sat, 01 Aug 2026 00:00:00 +0000</pubDate>
+      <description>Single prompt to video — WITH background music. We tested the new feature end-to-end and it works. Here are the results, the technical tweaks that made it happen, and what's next.</description>
+    </item>
+    <item>
+      <title>Director vs linyan.io</title>
+      <link>https://flowdaptor.ai/blog/director-vs-linyan/</link>
+      <guid isPermaLink="true">https://flowdaptor.ai/blog/director-vs-linyan/</guid>
+      <pubDate>Wed, 01 Jul 2026 00:00:00 +0000</pubDate>
+      <description>We tested both platforms' single sentence to video feature — the cornerstone of linyan.io's site. Here's what actually happens when you type one sentence and hit generate.</description>
+    </item>
+    <item>
+      <title>Scale Isn't Everything in AI</title>
+      <link>https://flowdaptor.ai/blog/scale-isnt-everything/</link>
+      <guid isPermaLink="true">https://flowdaptor.ai/blog/scale-isnt-everything/</guid>
+      <pubDate>Wed, 01 Jul 2026 00:00:00 +0000</pubDate>
+      <description>From the Stanford symposium: Why Sakana AI's lean approach may be the real disruptor in 2026's AI race.</description>
+    </item>
+    <item>
+      <title>Same prompt, 30 seconds: where we lose to LTX</title>
+      <link>https://flowdaptor.ai/blog/linyan-vs-ltx/</link>
+      <guid isPermaLink="true">https://flowdaptor.ai/blog/linyan-vs-ltx/</guid>
+      <pubDate>Wed, 01 Jul 2026 00:00:00 +0000</pubDate>
+      <description>One prompt, two engines, no retries. LTX-2.3 Pro rendered both characters. Our Seedance 2.0 pipeline never rendered the second one at all — and Pika's output suggests we're not the only ones.</description>
+    </item>
+    <item>
+      <title>We used a fantasy feature film to break our own product</title>
+      <link>https://flowdaptor.ai/blog/linyan-stress-test/</link>
+      <guid isPermaLink="true">https://flowdaptor.ai/blog/linyan-stress-test/</guid>
+      <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
+      <description>70+ clips, two non-human characters, a dying firelight scene. What held up, what didn't, and what we're fixing next.</description>
+    </item>
+    <item>
+      <title>AI F*** Me 3 Times Before Lunch</title>
+      <link>https://flowdaptor.ai/blog/ai-three-times-before-lunch/</link>
+      <guid isPermaLink="true">https://flowdaptor.ai/blog/ai-three-times-before-lunch/</guid>
+      <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
+      <description>A morning of mundane AI failures after rejecting dark AI spirituality. A true story from Yishun.</description>
+    </item>
+    <item>
+      <title>How we helped Sagelion make The Jade Tithe</title>
+      <link>https://flowdaptor.ai/blog/jade-tithe/</link>
+      <guid isPermaLink="true">https://flowdaptor.ai/blog/jade-tithe/</guid>
+      <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
+      <description>A fantasy drama, an OpenClaw pipeline, and 70+ AI-generated cinematic clips. Here's how it came together.</description>
+    </item>
+    <item>
+      <title>The future of agentic AI — what changes in the next 6–12 months</title>
+      <link>https://flowdaptor.ai/blog/the-future-of-agentic-ai/</link>
+      <guid isPermaLink="true">https://flowdaptor.ai/blog/the-future-of-agentic-ai/</guid>
+      <pubDate>Fri, 01 May 2026 00:00:00 +0000</pubDate>
+      <description>From pilots to bounded autonomy: multi-agent orchestration, CLI agents, and why vertical beats "do everything."</description>
+    </item>
+  </channel>
+</rss>
