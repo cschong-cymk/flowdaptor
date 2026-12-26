@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>A robot, a boy, and an ice cream cone — FlowDaptor Blog</title>
+<meta name="description" content="One prompt, 18 seconds, and a chase scene that holds together: our linyan.io pipeline rendered two characters, real-world Singapore streets, and a payoff worth watching." />
+<link rel="canonical" href="https://flowdaptor.ai/blog/linyan-robot-ice-cream/" />
+<link rel="stylesheet" href="../../assets/site.css?v=20260616-1713" />
+<link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+<style>
+.post { max-width: 720px; margin: 0 auto; padding: 0 2.5rem 6rem; }
+.post p { font-size: 15px; line-height: 1.8; color: var(--text-secondary); margin-bottom: 1.4rem; }
+.post h2 { font-family: var(--font-head); font-size: 1.4rem; font-weight: 700; color: var(--text-primary); margin: 3rem 0 1rem; line-height: 1.3; }
+.post strong { color: var(--text-primary); }
+.post-meta { font-size: 11px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.12em; margin-bottom: 2.5rem; }
+.post-video-wrap { border-radius: 10px; overflow: hidden; border: 1px solid var(--border); background: var(--surface); margin: 2rem 0; }
+.post-video-wrap video { width: 100%; display: block; aspect-ratio: 480 / 848; }
+.post-video-cap { font-size: 12px; color: var(--text-muted); padding: 0.8rem 1.2rem; border-top: 1px solid var(--border); line-height: 1.6; }
+.post-prompt { background: var(--surface); border: 1px solid var(--border); border-left: 3px solid var(--brand-blue); border-radius: 8px; padding: 1.2rem 1.4rem; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; line-height: 1.7; color: var(--text-secondary); margin: 0 0 1.4rem; white-space: pre-wrap; }
+.post-frames { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin: 2rem 0; }
+.post-frames img { width: 100%; border-radius: 8px; border: 1px solid var(--border); display: block; }
+.post-frames figcaption { font-size: 11px; color: var(--text-muted); text-align: center; margin-top: 0.5rem; line-height: 1.5; }
+.post-note { font-size: 13px; color: var(--text-muted); border-top: 1px solid var(--border); padding-top: 1.2rem; margin-top: 3rem; line-height: 1.7; }
+@media (max-width: 760px) { .post { padding: 0 1.5rem 4rem; } .post-frames { grid-template-columns: 1fr; } }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "A robot, a boy, and an ice cream cone",
+  "description": "One prompt, 18 seconds, and a chase scene that holds together: our linyan.io pipeline rendered two characters, real-world Singapore streets, and a payoff worth watching.",
+  "url": "https://flowdaptor.ai/blog/linyan-robot-ice-cream/",
+  "datePublished": "2026-12-26",
+  "dateModified": "2026-12-26",
+  "author": {
+    "@type": "Organization",
+    "name": "FlowDaptor",
+    "url": "https://flowdaptor.ai/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "FlowDaptor",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://flowdaptor.ai/favicon-96x96.png"
+    }
+  },
+  "image": "https://flowdaptor.ai/assets/linyan-robot-ice-cream-poster.jpg"
+}
+</script>
+</head>
+<body>
+
+<nav class="fd-nav">
+  <a href="../../" class="fd-logo"><img src="../../assets/flowdaptor-logo-small.png" alt="FlowDaptor" /></a>
+  <ul class="fd-nav-links">
+    <li><a href="../../products/">Products</a></li>
+    <li><a href="../../workflow/">Workflows</a></li>
+    <li><a href="../../enterprise/">Enterprise</a></li>
+    <li><a href="../../training/">Training</a></li>
+    <li><a href="../../blog/" class="active">Blog</a></li>
+    <li><a href="../../about/">About</a></li>
+    <li><a href="../../store/" class="store-link"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="width:13px;height:13px;"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>Store</a></li>
+  </ul>
+  <a class="fd-nav-cta" href="../../contact/">Get in touch</a>
+</nav>
+
+<section class="fd-hero">
+  <div class="fd-hero-top single">
+    <div>
+      <div class="fd-tag">Build Log · linyan.io</div>
+      <h1>A robot, a boy, and an <em>ice cream cone.</em></h1>
+      <p>One prompt, 18 seconds, and a chase scene that holds together: two characters, real-world Singapore streets, and a payoff worth watching.</p>
+    </div>
+  </div>
+</section>
+
+<article class="post">
+
+  <div class="post-meta">December 2026 · Build log</div>
+
+  <p>We spend a lot of time on this blog breaking our own product. Character consistency failing, second characters never rendering, scenery melting into abstraction. So when we ran a single-prompt test and it simply <em>worked</em> — clean two-character continuity, a location that stays put, and a comedic beat that lands — it deserves a post of its own.</p>
+
+  <p>The premise: a friendly white robot on a Singapore street is holding an ice cream cone when a small boy snatches it and bolts. The robot gives chase, catches up, and hands the cone back. The boy is briefly devastated, then delighted. Eighteen seconds, no dialogue beyond the chase, no text overlays — the whole story told through action and expression.</p>
+
+  <div class="post-video-wrap">
+    <video controls playsinline preload="metadata" poster="../../assets/linyan-robot-ice-cream-poster.jpg">
+      <source src="../../assets/linyan-robot-ice-cream.mp4" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+    <div class="post-video-cap">The full 18-second clip, unedited. Portrait 480×848, H.264, generated single-prompt through the linyan.io pipeline.</div>
+  </div>
+
+  <h2>What held up</h2>
+
+  <p><strong>Two characters, both rendered, both consistent.</strong> The boy keeps his yellow shirt, blue shorts, and red sneakers from the first frame to the last. The robot keeps its white shell, black underlayer, and teal accent lights through every shot. That sounds like table stakes — our LTX comparison showed it isn't.</p>
+
+  <p><strong>The location stayed a location.</strong> This is a real place: a shophouse street with striped awnings, glass-covered walkways, green street trees, and a skyline behind — the kind of backdrop AI video usually melts into motion blur the moment a character sprints. Here the street stays legible even in the chase shots, which are heavily motion-blurred but never incoherent.</p>
+
+  <p><strong>The story has a spine.</strong> Steal → chase → catch → handover → joy. Each beat gets its own shot, the boy's face reads clearly at the emotional turning points (the open-mouthed wail at being caught, the crinkled smile at the happy ending), and the robot's intent stays readable throughout — guardian, not menace.</p>
+
+  <div class="post-frames">
+    <figure><img src="../../assets/linyan-robot-ice-cream-1-chase.jpg" alt="The robot mid-chase toward the camera, ice cream in hand, street blurring behind it" /><figcaption>The chase, robot POV</figcaption></figure>
+    <figure><img src="../../assets/linyan-robot-ice-cream-2-caught.jpg" alt="The boy caught mid-wail as the robot leans in to return the cone" /><figcaption>Caught — and handed back</figcaption></figure>
+    <figure><img src="../../assets/linyan-robot-ice-cream-3-happy.jpg" alt="The boy beaming, cone in hand, robot watching over his shoulder" /><figcaption>The payoff</figcaption></figure>
+  </div>
+
+  <h2>Where it still shows</h2>
+
+  <p>We won't pretend the clip is flawless. The voice line reads as a single emotional register ("Come back here! Give it back!") rather than real acting — fine for slapstick, thin for drama. The boy's sprint is an impression of running more than a biomechanical one, and the bystanders stay statue-still rather than reacting to a robot chasing a child. None of it breaks the scene. All of it is on the list of things we'd want before calling this "film-ready" rather than "social-ready."</p>
+
+  <h2>What we take from it</h2>
+
+  <p>The hardest problems we've been reporting on — second-character rendering, background stability, cross-shot identity — did not appear in this generation. That is one test, one generation, and a forgiving subject (cartoonish characters on a sunny day). But it is the first time a single-prompt test of ours has shipped this complete: a two-beat story, two consistent characters, one stable location, and an ending that actually lands.</p>
+
+  <p>That's the direction we're pushing linyan.io. When the tool stops being the risk in the room, the only thing left is the idea you bring to it — and "robot vs. ice-cream thief" is a pretty good idea.</p>
+
+  <div class="post-note">The clip was generated on the linyan.io single-prompt pipeline in December 2026 and is posted here unedited as a build-log record. If you'd like to run your own prompt through the pipeline, <a href="../../contact/">get in touch</a>.</div>
+
+</article>
+
+<footer class="fd-footer">
+  <div class="fd-footer-logo"><img src="../../assets/flowdaptor-logo-small.png" alt="FlowDaptor" /></div>
+  <div class="fd-footer-links">
+    <a href="../../products/">Products</a><a href="../../workflow/">Workflows</a><a href="../../enterprise/">Enterprise</a>
+    <a href="../../training/">Training</a><a href="../../blog/">Blog</a><a href="../../about/">About</a>
+    <a href="../../store/">Store</a><a href="../../contact/">Contact</a>
+  </div>
+  <div class="fd-footer-copy">FlowDaptor Pte. Ltd. &copy; 2026</div>
+</footer>
+<script src="../../assets/nav.js" defer></script>
+</body>
+</html>
