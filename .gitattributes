@@ -1,3 +1,6 @@
 assets/hero.original.mp4 filter=lfs diff=lfs merge=lfs -text
 assets/*.mp4 filter=lfs diff=lfs merge=lfs -text
 *.mp4 filter=lfs diff=lfs merge=lfs -text
+
+# Serve real file on GitHub Pages (no LFS)
+assets/linyan-robot-ice-cream.mp4 !filter !diff !merge
