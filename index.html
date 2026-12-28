@@ -104,14 +104,19 @@
   position: absolute;
   inset: 0;
 }
-.fd-hero-video {
-  position: absolute;
-  inset: 0;
+.fd-hero-video-wrap {
+  margin-top: 3rem;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  aspect-ratio: 16 / 9;
+}
+.fd-hero-video-wrap video {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center;
-  z-index: 0;
+  display: block;
 }
 
 /* SVG node animations */
@@ -198,9 +203,6 @@
 
   <!-- ANIMATED HERO VISUAL -->
   <div class="fd-hero-right">
-    <video class="fd-hero-video" autoplay muted loop playsinline>
-      <source src="assets/command-hero.mp4" type="video/mp4" />
-    </video>
     <div class="fd-hero-svg-wrap">
       <svg viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
         <defs>
@@ -218,7 +220,7 @@
         </defs>
 
         <!-- Background -->
-        <rect width="800" height="600" fill="transparent"/>
+        <rect width="800" height="600" fill="#0a0a0f"/>
         <rect width="800" height="600" fill="url(#bg-glow)"/>
         <rect width="800" height="600" fill="url(#accent-glow)"/>
 
@@ -312,6 +314,12 @@
     </div>
   </div>
 </div><!-- /fd-hero-top -->
+
+  <div class="fd-hero-video-wrap">
+    <video autoplay muted loop playsinline>
+      <source src="assets/hero-video.mp4" type="video/mp4" />
+    </video>
+  </div>
 </section>
 
 <!-- TRUST BAR -->

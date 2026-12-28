@@ -1,3 +1,6 @@
 assets/hero.original.mp4 filter=lfs diff=lfs merge=lfs -text
 assets/*.mp4 filter=lfs diff=lfs merge=lfs -text
 *.mp4 filter=lfs diff=lfs merge=lfs -text
+# Deployed hero videos must be regular files so GitHub Pages serves the binary, not an LFS pointer
+assets/command-hero.mp4 !filter !diff !merge
+assets/hero-video.mp4 !filter !diff !merge
